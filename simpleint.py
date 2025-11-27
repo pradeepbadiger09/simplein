@@ -2,7 +2,7 @@ import sys
 
 # Check correct number of arguments
 if len(sys.argv) != 4:
-    print("Usage: python simple_interest.py <principal> <rate> <time>")
+    print("Usage: python simpleint.py <principal> <rate> <time>")
     sys.exit()
 
 # Read inputs from command-line
